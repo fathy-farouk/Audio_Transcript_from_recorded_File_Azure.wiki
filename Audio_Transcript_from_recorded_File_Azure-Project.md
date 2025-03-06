@@ -10,10 +10,10 @@
 4. Use the methods of the **SpeechRecognizer** object to call the underlying API functions. For example, the **RecognizeOnceAsync()** method uses the Azure AI Speech service to asynchronously transcribe a single spoken utterance.
 5. Process the response from the Azure AI Speech service. In the case of the **RecognizeOnceAsync()** method, the result is a SpeechRecognitionResult object that includes the following properties:
 * _Duration_
-_•OffsetInTicks_
-_•Properties_
-_•Reason_
-_•ResultId_
-_•Text_
+* _OffsetInTicks_
+* _Properties_
+* _Reason_
+* _ResultId_
+* _Text_
 
 
