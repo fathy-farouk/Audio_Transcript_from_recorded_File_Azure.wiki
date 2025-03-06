@@ -9,7 +9,7 @@
 3. Use the **SpeechConfig** and **AudioConfig** to create a **SpeechRecognizer** object. This object is a proxy client for the Speech to text API.
 4. Use the methods of the **SpeechRecognizer** object to call the underlying API functions. For example, the **RecognizeOnceAsync()** method uses the Azure AI Speech service to asynchronously transcribe a single spoken utterance.
 5. Process the response from the Azure AI Speech service. In the case of the **RecognizeOnceAsync()** method, the result is a SpeechRecognitionResult object that includes the following properties:
-__•_Duration_
+* _Duration_
 _•OffsetInTicks_
 _•Properties_
 _•Reason_
