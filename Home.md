@@ -21,11 +21,37 @@ Output sample:
 ![image](https://github.com/user-attachments/assets/3fc42e0f-405d-47a4-9f46-98abeede03ca)
 
 
-# Note: for importing recording file:
-## File type/extention must be .WAV
+# Note:  Azure Speech-to-Text supports multiple formats, but for best accuracy and performance, you should follow these conditions:
+
+## ✅ Recommended Audio Format for Azure Speech-to-Text
+For best transcription quality, your audio file should be:
+
+* Format: .wav (PCM or RIFF)
+* Bitrate: 16-bit
+* Sampling Rate: 16 kHz or 8 kHz (higher is better)
+* Channels: Mono (1 channel)
+* Encoding: PCM (Pulse Code Modulation) or WAV
+
+## ✅ Other Supported Formats
+Azure also supports these formats:
+
+* MP3
+* M4A
+* FLAC
+* OGG
+* AMR
+* Opus
+However, these formats might need conversion before transcription for best results.
+
+## ❌ Avoid These Issues
+* Stereo (2 channels) files → Azure might fail or drop one channel.
+* Low-quality audio (below 8 kHz) → Leads to poor transcription accuracy.
+* Compressed audio (MP3, AAC, etc.) → Less accurate than PCM/WAV.
+
+## File type/extention used is .WAV
 ![image](https://github.com/user-attachments/assets/dfc9d26e-b7bd-4fae-9b64-e4e7fdf0c3ef)
 
-## File must be Mono Channel
+## File type used is Mono Channel
 ![image](https://github.com/user-attachments/assets/5b6f23d2-44ac-4842-b789-e9495da1e935)
 
 
