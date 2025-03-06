@@ -2,7 +2,7 @@ Welcome to the Audio_Transcript_fro# Goal: I this will describe Azure Speech to 
 
 ## Using the Azure AI Speech SDK
 
-![image](https://github.com/user-attachments/assets/4abb8a09-a4d4-4a7e-80e1-4243ecb2e2bb)
+![image](https://github.com/user-attachments/assets/bfe5382c-a958-493e-9510-ee071d7bb267)
 
 1. Use a SpeechConfig object to encapsulate the information required to connect to your Azure AI Speech resource. Specifically, **its location and key**.
 2. Optionally, use an **AudioConfig** to define the input source for the audio to be transcribed. By default, this is the default system microphone, but you can also specify an audio file.
