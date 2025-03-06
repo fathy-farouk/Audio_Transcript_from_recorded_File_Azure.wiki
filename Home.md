@@ -21,7 +21,8 @@ Output sample:
 ![image](https://github.com/user-attachments/assets/3fc42e0f-405d-47a4-9f46-98abeede03ca)
 
 
-# Note:  Azure Speech-to-Text supports multiple formats, but for best accuracy and performance, you should follow these conditions:
+# Note:  
+## Azure Speech-to-Text supports multiple formats, but for best accuracy and performance, you should follow these conditions:
 
 ## ✅ Recommended Audio Format for Azure Speech-to-Text
 For best transcription quality, your audio file should be:
