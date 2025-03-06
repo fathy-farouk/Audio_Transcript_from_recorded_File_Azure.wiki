@@ -21,6 +21,11 @@ Output sample:
 ![image](https://github.com/user-attachments/assets/3fc42e0f-405d-47a4-9f46-98abeede03ca)
 
 
+# Note: for importing recording file:
+## File type/extention must be .WAV
+![image](https://github.com/user-attachments/assets/dfc9d26e-b7bd-4fae-9b64-e4e7fdf0c3ef)
+
+## File must be Mono Channel
+![image](https://github.com/user-attachments/assets/5b6f23d2-44ac-4842-b789-e9495da1e935)
 
 
-m_recorded_File_Azure wiki!
