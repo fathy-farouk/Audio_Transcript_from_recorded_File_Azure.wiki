@@ -16,4 +16,10 @@
 * _ResultId_
 * _Text_
 
+Output sample:
+
+![image](https://github.com/user-attachments/assets/3fc42e0f-405d-47a4-9f46-98abeede03ca)
+
+
+
 
